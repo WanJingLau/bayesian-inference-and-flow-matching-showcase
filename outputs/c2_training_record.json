@@ -1,0 +1,6 @@
+{
+  "training_seconds": 2669.8174545000074,
+  "mean_epoch_seconds": 33.3711277325001,
+  "final_train_mse": 0.34159493255615236,
+  "final_eval_mse": 0.34277419233322143
+}

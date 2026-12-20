@@ -1,0 +1,5 @@
+Prior,Data,Posterior,ML estimate,Posterior mean,MAP,P(theta > 0.8 | D),Deploy?
+"Beta(1,1)",Batch 1,"Beta(7,5)",0.6,0.5833333333333334,0.6,0.05040957439999995,False
+"Beta(1,1)",All batches,"Beta(86,16)",0.85,0.8431372549019608,0.85,0.8811068439013521,False
+"Beta(8,2)",Batch 1,"Beta(14,6)",0.6,0.7,0.7222222222222222,0.16306230424853527,False
+"Beta(8,2)",All batches,"Beta(93,17)",0.85,0.8454545454545455,0.8518518518518519,0.9009229511077645,False

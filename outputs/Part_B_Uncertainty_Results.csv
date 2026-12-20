@@ -1,0 +1,2 @@
+posterior_alpha,posterior_beta,predictive_success_probability,credible_interval_lower,credible_interval_upper,probability_theta_above_0_8,monte_carlo_probability,monte_carlo_draws,monte_carlo_seed,monte_carlo_standard_error,deployment_rule_met
+87,18,0.8285714285714286,0.751231581358272,0.8940758028229896,0.7882666594109131,0.78966,100000,6010,0.001291906858376689,False

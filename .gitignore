@@ -1,0 +1,7 @@
+/private/
+/showcase.zip
+*.ipynb
+*.pt
+*.npz
+*.npy
+__pycache__/

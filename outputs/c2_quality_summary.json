@@ -1,0 +1,91 @@
+{
+  "visual_rubric": "0=not coherent; 1=animal-like; 2=recognisably cat-like",
+  "matched_20_vs_100_step_pixel_mse": 0.006295298226177692,
+  "matched_20_vs_100_step_pixel_mae": 0.021261733025312424,
+  "results": [
+    {
+      "configuration": "early_epoch20_steps100",
+      "scores_by_seed_0_to_15": [
+        1,
+        2,
+        2,
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        1,
+        2,
+        2,
+        1,
+        2,
+        0
+      ],
+      "mean_recognisability_out_of_2": 1.625,
+      "recognisable_cat_count_score_2": 11,
+      "recognisable_cat_percentage": 68.8,
+      "mean_pairwise_pixel_mse": 0.752,
+      "out_of_range_pixel_percentage": 32.884,
+      "sampling_seconds_for_16": 5.2317,
+      "nfe_per_image": 100
+    },
+    {
+      "configuration": "baseline_epoch80_steps100",
+      "scores_by_seed_0_to_15": [
+        1,
+        2,
+        2,
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        1,
+        2,
+        2,
+        1,
+        2,
+        2
+      ],
+      "mean_recognisability_out_of_2": 1.75,
+      "recognisable_cat_count_score_2": 12,
+      "recognisable_cat_percentage": 75.0,
+      "mean_pairwise_pixel_mse": 0.7664,
+      "out_of_range_pixel_percentage": 56.083,
+      "sampling_seconds_for_16": 4.1684,
+      "nfe_per_image": 100
+    },
+    {
+      "configuration": "late_epoch80_steps20",
+      "scores_by_seed_0_to_15": [
+        1,
+        2,
+        2,
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        1,
+        2,
+        2,
+        1,
+        2,
+        2
+      ],
+      "mean_recognisability_out_of_2": 1.75,
+      "recognisable_cat_count_score_2": 12,
+      "recognisable_cat_percentage": 75.0,
+      "mean_pairwise_pixel_mse": 0.7396,
+      "out_of_range_pixel_percentage": 46.684,
+      "sampling_seconds_for_16": 0.6842,
+      "nfe_per_image": 20
+    }
+  ]
+}
